@@ -1,0 +1,39 @@
+export const IMAGES = {
+  heroLawn:
+    'https://images.pexels.com/photos/4469133/pexels-photo-4469133.jpeg?auto=compress&cs=tinysrgb&w=1920',
+  beforeOvergrown:
+    'https://images.pexels.com/photos/12949420/pexels-photo-12949420.jpeg?auto=compress&cs=tinysrgb&w=1400',
+  afterStriped:
+    'https://images.pexels.com/photos/280222/pexels-photo-280222.jpeg?auto=compress&cs=tinysrgb&w=1400',
+  bookStep:
+    'https://images.pexels.com/photos/5163429/pexels-photo-5163429.jpeg?auto=compress&cs=tinysrgb&w=1000',
+  mowStep:
+    'https://images.pexels.com/photos/6728925/pexels-photo-6728925.jpeg?auto=compress&cs=tinysrgb&w=1000',
+  relaxStep:
+    'https://images.pexels.com/photos/34595858/pexels-photo-34595858.jpeg?auto=compress&cs=tinysrgb&w=1000',
+  statsBg:
+    'https://images.pexels.com/photos/186236/pexels-photo-186236.jpeg?auto=compress&cs=tinysrgb&w=1920',
+  quoteSide:
+    'https://images.pexels.com/photos/4162016/pexels-photo-4162016.jpeg?auto=compress&cs=tinysrgb&w=1200',
+  bookingBg:
+    'https://images.pexels.com/photos/8143668/pexels-photo-8143668.jpeg?auto=compress&cs=tinysrgb&w=1920',
+  gallery: [
+    'https://images.pexels.com/photos/280222/pexels-photo-280222.jpeg?auto=compress&cs=tinysrgb&w=900',
+    'https://images.pexels.com/photos/7546775/pexels-photo-7546775.jpeg?auto=compress&cs=tinysrgb&w=900',
+    'https://images.pexels.com/photos/12220735/pexels-photo-12220735.jpeg?auto=compress&cs=tinysrgb&w=900',
+    'https://images.pexels.com/photos/38194805/pexels-photo-38194805.jpeg?auto=compress&cs=tinysrgb&w=900',
+    'https://images.pexels.com/photos/27397124/pexels-photo-27397124.jpeg?auto=compress&cs=tinysrgb&w=900',
+    'https://images.pexels.com/photos/8082323/pexels-photo-8082323.jpeg?auto=compress&cs=tinysrgb&w=900',
+    'https://images.pexels.com/photos/186077/pexels-photo-186077.jpeg?auto=compress&cs=tinysrgb&w=900',
+    'https://images.pexels.com/photos/4469146/pexels-photo-4469146.jpeg?auto=compress&cs=tinysrgb&w=900',
+    'https://images.pexels.com/photos/5760/bench-garden-grass-evening.jpg?auto=compress&cs=tinysrgb&w=900',
+  ],
+  avatars: [
+    'https://images.pexels.com/photos/35367077/pexels-photo-35367077.jpeg?auto=compress&cs=tinysrgb&w=200',
+    'https://images.pexels.com/photos/29615996/pexels-photo-29615996.png?auto=compress&cs=tinysrgb&w=200',
+    'https://images.pexels.com/photos/7717254/pexels-photo-7717254.jpeg?auto=compress&cs=tinysrgb&w=200',
+    'https://images.pexels.com/photos/15019490/pexels-photo-15019490.jpeg?auto=compress&cs=tinysrgb&w=200',
+    'https://images.pexels.com/photos/13214672/pexels-photo-13214672.jpeg?auto=compress&cs=tinysrgb&w=200',
+    'https://images.pexels.com/photos/977418/pexels-photo-977418.jpeg?auto=compress&cs=tinysrgb&w=200',
+  ],
+};

@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-offwhite font-body text-charcoal antialiased;
+  }
+
+  ::selection {
+    @apply bg-moss-pale text-pine;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-pine px-7 py-3.5 font-display text-base font-semibold text-white transition-all duration-200 hover:bg-pine-dark hover:-translate-y-0.5 hover:shadow-lifted active:translate-y-0;
+  }
+
+  .btn-light {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 font-display text-base font-semibold text-charcoal transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lifted active:translate-y-0;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-white/25 bg-white/10 px-7 py-3.5 font-display text-base font-semibold text-white backdrop-blur-sm transition-all duration-200 hover:bg-white/20 hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-charcoal/10 bg-white px-7 py-3.5 font-display text-base font-semibold text-charcoal transition-all duration-200 hover:-translate-y-0.5 hover:border-charcoal/25 hover:shadow-lifted active:translate-y-0;
+  }
+
+  .card {
+    @apply rounded-4xl border border-charcoal/[0.06] bg-white shadow-soft;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 font-display text-xs font-semibold uppercase tracking-[0.16em] text-moss;
+  }
+
+  .field {
+    @apply w-full rounded-xl border border-charcoal/10 bg-white px-4 py-3 text-charcoal outline-none transition-all placeholder:text-charcoal/35 focus:border-pine focus:ring-4 focus:ring-pine/10;
+  }
+
+  .field-label {
+    @apply mb-2 block text-sm font-semibold text-charcoal;
+  }
+
+  .dark-overlay {
+    @apply absolute inset-0 bg-gradient-to-b from-pine-deeper/80 via-pine-deeper/60 to-pine-deeper/85;
+  }
+}
