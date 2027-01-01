@@ -19,7 +19,7 @@ export function BookingForm() {
   };
 
   return (
-    <section id="book" className="relative overflow-hidden py-20 sm:py-28">
+    <section id="book" className="relative overflow-hidden bg-pine-deeper py-20 sm:py-28">
       <img
         src={IMAGES.bookingBg}
         alt=""

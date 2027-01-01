@@ -10,14 +10,14 @@ const STATS = [
 
 export function StatsBar() {
   return (
-    <section className="relative overflow-hidden py-20 sm:py-24">
+    <section className="relative overflow-hidden bg-pine-deeper py-20 sm:py-24">
       <img
         src={IMAGES.statsBg}
         alt=""
         aria-hidden="true"
         className="absolute inset-0 h-full w-full object-cover"
       />
-      <div className="absolute inset-0 bg-pine-deeper/85" />
+      <div className="absolute inset-0 bg-pine-deeper/95" />
 
       <div className="relative mx-auto grid max-w-6xl grid-cols-1 gap-10 px-4 text-center sm:grid-cols-3 sm:px-6">
         {STATS.map((stat) => (

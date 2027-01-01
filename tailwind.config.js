@@ -1,5 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 export default {
+  darkMode: ['class', '[data-theme="dark"]'],
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
     extend: {
@@ -10,8 +11,8 @@ export default {
           deeper: '#0F2A18',
         },
         moss: {
-          DEFAULT: '#4C8C3A',
-          light: '#6BA756',
+          DEFAULT: '#356B27',
+          light: '#A7D7A1',
           pale: '#EAF2E4',
         },
         offwhite: '#F7F5F0',
@@ -22,8 +23,8 @@ export default {
         },
       },
       fontFamily: {
-        display: ['"Inter Tight"', 'system-ui', 'sans-serif'],
-        body: ['"Inter"', 'system-ui', 'sans-serif'],
+        display: ['"system-ui"', 'system-ui', 'sans-serif'],
+        body: ['"system-ui"', 'system-ui', 'sans-serif'],
       },
       boxShadow: {
         soft: '0 1px 2px rgba(26, 26, 26, 0.04), 0 8px 24px rgba(26, 26, 26, 0.07)',
