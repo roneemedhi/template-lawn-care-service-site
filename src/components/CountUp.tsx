@@ -25,7 +25,7 @@ export function CountUp({ end, suffix = '', durationMs = 1800, className = '' }:
         const tick = (now: number) => {
           const progress = Math.min((now - start) / durationMs, 1);
           const eased = 1 - Math.pow(1 - progress, 3);
-          setValue(Math.round(end * eased));
+          setValue(Math.min(1000000, Math.max(0, Math.round((Number.isFinite(end) ? end : 0) * eased))));
           if (progress < 1) requestAnimationFrame(tick);
         };
         requestAnimationFrame(tick);

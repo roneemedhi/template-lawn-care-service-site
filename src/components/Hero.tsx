@@ -3,7 +3,7 @@ import { IMAGES } from '@/data/images';
 
 export function Hero() {
   return (
-    <section id="top" className="relative flex min-h-[92vh] items-center overflow-hidden">
+    <section id="top" className="relative flex min-h-[92vh] items-center overflow-hidden bg-pine-deeper">
       <div className="absolute inset-0 overflow-hidden">
         <img
           src={IMAGES.heroLawn}

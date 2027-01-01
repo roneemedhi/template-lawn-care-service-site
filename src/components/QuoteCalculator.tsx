@@ -34,7 +34,10 @@ export function QuoteCalculator() {
     const sizeBase = SIZES.find((s) => s.id === size)!.base;
     const freq = FREQUENCIES.find((f) => f.id === frequency)!.multiplier;
     const extras = addOns.reduce((sum, id) => sum + (ADD_ONS.find((a) => a.id === id)!.price), 0);
-    return Math.round(sizeBase * freq + extras);
+    // Clamp explained: estimate is limited to $0-$1,000,000 per visit so
+    // edited template prices can never show NaN, Infinity or a wild total.
+    const raw = Math.round(sizeBase * freq + extras);
+    return Math.min(1000000, Math.max(0, Number.isFinite(raw) ? raw : 0));
   }, [size, frequency, addOns]);
 
   const toggleAddOn = (id: AddOnId) => {
@@ -151,13 +154,13 @@ export function QuoteCalculator() {
           </div>
 
           <div className="lg:sticky lg:top-24 lg:self-start">
-            <div className="relative overflow-hidden rounded-4xl shadow-lifted">
+            <div className="relative overflow-hidden rounded-4xl bg-pine-deeper shadow-lifted">
               <img
                 src={IMAGES.quoteSide}
                 alt="Lawn mower cutting fresh grass"
                 className="absolute inset-0 h-full w-full object-cover"
               />
-              <div className="absolute inset-0 bg-pine-deeper/85" />
+              <div className="absolute inset-0 bg-pine-deeper/95" />
 
               <div className="relative px-7 pb-8 pt-9 text-center">
                 <p className="font-display text-sm font-semibold uppercase tracking-[0.16em] text-white/50">
@@ -196,7 +199,7 @@ export function QuoteCalculator() {
                   Lock in this price
                 </a>
                 <p className="mt-4 text-xs leading-relaxed text-white/40">
-                  Estimates are exact for standard lots. Odd-shaped jungle? We'll quote it fair.
+                  Estimates are exact for standard lots and limited to $0-$1,000,000 per visit. Odd-shaped jungle? We'll quote it fair.
                 </p>
               </div>
             </div>

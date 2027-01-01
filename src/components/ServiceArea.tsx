@@ -247,7 +247,6 @@ export function ServiceArea() {
                   y={SHOP.y + 22}
                   textAnchor="middle"
                   fill="#FFFFFF"
-                  fontSize="11.5"
                   {...MAP_LABEL_STYLE}
                 >
                   OUR SHOP
